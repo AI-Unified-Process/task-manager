@@ -9,4 +9,8 @@ src/main/frontend/index.html
 .classpath
 .project
 .settings/
-.mvn/
+.mvn/*
+!.mvn/jvm.config
+!.mvn/wrapper/
+.mvn/wrapper/*
+!.mvn/wrapper/maven-wrapper.properties
